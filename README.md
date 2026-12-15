@@ -113,8 +113,8 @@ Every self-operated network engine also powers a free, ad-free web lookup tool w
 ## Related Links
 
 - **Website & Pricing**: https://antapi.dev · https://antapi.dev/pricing
-- **Official Go CLI**: [xiaopozhu/antapi-cli](https://github.com/xiaopozhu/antapi-cli)
-- **Automated Domain Monitoring GitHub Action**: [xiaopozhu/domain-monitor-action](https://github.com/xiaopozhu/domain-monitor-action)
+- **Official Go CLI**: [antapi-dev/antapi-cli](https://github.com/antapi-dev/antapi-cli)
+- **Automated Domain Monitoring GitHub Action**: [antapi-dev/domain-monitor-action](https://github.com/antapi-dev/domain-monitor-action)
 - **Support**: `hello@antapi.dev`
 
 ## License

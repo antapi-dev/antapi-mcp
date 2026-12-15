@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "websiteUrl": "https://antapi.dev/mcp",
   "repository": {
-    "url": "https://github.com/xiaopozhu/antapi-mcp",
+    "url": "https://github.com/antapi-dev/antapi-mcp",
     "source": "github"
   },
   "remotes": [
